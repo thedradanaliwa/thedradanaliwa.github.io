@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗黑童话系列小红帽_暗黑童话小红帽品牌空间_暗黑系小红帽手作服饰</title>
+<meta name="description" content="暗黑童话系列小红帽品牌官网，专注暗黑童话小红帽主题手作服饰与配饰，提供联名企划、系列图鉴、工艺解析与线下体验活动。">
+<meta name="keywords" content="暗黑童话系列小红帽,暗黑童话小红帽,暗黑系小红帽手作服饰,小红帽斗篷,哥特童话配饰">
+<meta name="author" content="暗黑童话系列小红帽">
+<meta property="og:title" content="暗黑童话系列小红帽_暗黑童话小红帽品牌空间">
+<meta property="og:description" content="以暗黑童话系列小红帽为核心的原创服饰品牌，讲述红线、狼影与斗篷之间的故事。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2b1b2f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#241a2b;
+  --ink-2:#3a2b42;
+  --paper:#f4eef1;
+  --paper-2:#ece3ea;
+  --wine:#8e2340;
+  --wine-deep:#6b152c;
+  --blood:#c0392b;
+  --gold:#b9903c;
+  --muted:#6b5e6a;
+  --line:rgba(36,26,43,.12);
+  --shadow:0 18px 46px rgba(43,27,47,.16);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.6vw,2.2rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.5rem 1rem;z-index:99;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(36,26,43,.94);
+  backdrop-filter:blur(10px);
+  color:#f6eef2;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.bar{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-size:clamp(1rem,1.5vw,1.22rem);font-weight:800;letter-spacing:.06em;
+  color:#fff;white-space:nowrap;display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--blood);box-shadow:0 0 0 4px rgba(192,57,43,.22)}
+.nav{margin-left:auto;display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:#e8dbe2;
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outline:none}
+.nav a[aria-current="true"]{background:var(--wine);color:#fff}
+.search{
+  display:flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.1);
+  border-radius:999px;padding:.28rem .5rem .28rem .8rem;
+  border:1px solid transparent;transition:border-color .2s;
+}
+.search:focus-within{border-color:rgba(255,255,255,.45)}
+.search input{
+  background:transparent;border:0;color:#fff;font-size:.9rem;width:9.5rem;outline:none;font-family:inherit;
+}
+.search input::placeholder{color:rgba(255,255,255,.55)}
+.search button{
+  border:0;border-radius:999px;background:var(--wine);color:#fff;font-size:.8rem;
+  padding:.22rem .7rem;cursor:pointer;font-family:inherit;
+}
+.burger{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.3);
+  color:#fff;width:42px;height:38px;border-radius:10px;cursor:pointer;font-size:1.1rem;line-height:1;
+}
+@media (max-width:900px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:66px;flex-direction:column;align-items:stretch;
+    background:#2b1b2f;padding:.6rem 4vw 1rem;gap:.15rem;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .search{order:2;margin-top:.4rem}
+  .search input{width:100%;flex:1}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#f7eef2;
+  background:
+    radial-gradient(120% 90% at 12% 0%,rgba(142,35,64,.65),transparent 60%),
+    linear-gradient(160deg,#2b1b2f 0%,#3d2436 46%,#1d1420 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=1200&q=60");
+  background-size:cover;background-position:center;opacity:.16;mix-blend-mode:soft-light;pointer-events:none;
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.2rem,3vw,3rem);
+  padding:clamp(2.6rem,6vw,5.4rem) 0 clamp(2.4rem,5vw,4.6rem);align-items:center;
+}
+.pill{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;color:#f3c9d5;border:1px solid rgba(243,201,213,.45);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,5vw,3.5rem);letter-spacing:.02em;margin-bottom:.5em;
+  text-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+.hero h1 em{font-style:normal;color:#ffbccd}
+.hero p.lead{color:#dfd0d8;font-size:clamp(.98rem,1.25vw,1.12rem);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;font-family:inherit;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--blood);color:#fff;box-shadow:0 12px 26px rgba(192,57,43,.34)}
+.btn-primary:hover{background:#d9452f;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd9e2;outline-offset:2px}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.16);
+  transform:rotate(1.2deg);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;color:#e7d8e0;font-size:.9rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.02em}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1;transform:none;max-width:440px}
+}
+
+/* sections */
+section{padding:clamp(2.6rem,5.5vw,4.8rem) 0}
+.sec-head{max-width:62ch;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--wine);
+  font-weight:700;margin-bottom:.5rem;display:block;
+}
+.sec-head p{color:var(--muted);margin:0}
+.bg-alt{background:var(--paper-2)}
+.bg-dark{background:linear-gradient(160deg,#26192c,#1b1220);color:#eee2e8}
+.bg-dark .sec-head p,.bg-dark p{color:#cbbdc6}
+.bg-dark .eyebrow{color:#ffb3c4}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.8rem);align-items:start}
+.intro-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.quote{
+  border-left:3px solid var(--blood);padding:.6rem 0 .6rem 1.1rem;margin:1.2rem 0;
+  color:var(--ink-2);font-size:1.02rem;background:rgba(142,35,64,.05);border-radius:0 10px 10px 0;
+}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.2rem}
+.fact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.fact b{display:block;color:var(--wine);font-size:1.35rem;line-height:1.2}
+.fact span{font-size:.86rem;color:var(--muted)}
+@media (max-width:820px){.intro-grid{grid-template-columns:1fr}}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--wine);color:var(--wine)}
+.tag-btn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hint{font-size:.86rem;color:var(--muted);margin-left:auto}
+.grid{display:grid;gap:clamp(1rem,2vw,1.6rem);grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(142,35,64,.35)}
+.card figure{margin:0;position:relative;overflow:hidden;background:#ddd}
+.card figure img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(36,26,43,.82);color:#fff;
+  font-size:.74rem;letter-spacing:.08em;padding:.22rem .62rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.08rem}
+.card-body p{color:var(--muted);font-size:.92rem;margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;font-size:.84rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .78rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;
+  transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--blood);color:var(--blood)}
+.like-btn.active{background:rgba(192,57,43,.1);border-color:var(--blood);color:var(--blood)}
+.fav-btn{margin-left:auto}
+.fav-btn.active{background:rgba(185,144,60,.14);border-color:var(--gold);color:#8a6a22}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* timeline / process */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--wine);
+  border-radius:12px;padding:1.05rem 1.15rem;transition:box-shadow .25s,transform .25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+.step .no{counter-increment:s;font-weight:800;color:var(--gold);font-size:.86rem;letter-spacing:.14em;display:block;margin-bottom:.3rem}
+.step .no::before{content:"0" counter(s)}
+
+/* articles */
+.notes{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.note{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:1.15rem 1.25rem;transition:.25s;
+}
+.note:hover{background:rgba(255,255,255,.11);transform:translateY(-4px)}
+.note h3{color:#fff;font-size:1.04rem}
+.note time{font-size:.8rem;color:#b8a5b1;letter-spacing:.06em}
+.note p{font-size:.92rem;margin-top:.5rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:rgba(142,35,64,.4);box-shadow:0 10px 24px rgba(43,27,47,.08)}
+summary{
+  cursor:pointer;font-weight:600;list-style:none;display:flex;gap:.6rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"＋";color:var(--wine);font-weight:800;transition:transform .2s;display:inline-block;
+}
+details[open] summary::before{content:"－"}
+details p{margin:.7rem 0 .1rem;color:var(--muted);font-size:.93rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--wine-deep),#3a1a2c 70%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;
+  grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#e9cfd6;margin:0}
+@media (max-width:780px){.cta-band{grid-template-columns:1fr}}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+
+/* footer */
+.site-footer{background:#1b1220;color:#c8b8c1;padding:clamp(2rem,4vw,3rem) 0 2rem;font-size:.9rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.5fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.98rem;letter-spacing:.06em}
+.site-footer a:hover{color:#ffbccd;text-decoration:underline}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8f7f8a;font-size:.82rem}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+
+/* toast + top button + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:#241a2b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow);transition:.3s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--wine);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--blood)}
+.modal{
+  position:fixed;inset:0;background:rgba(24,16,28,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:90;backdrop-filter:blur(3px);
+}
+.modal.show{display:flex}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:560px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-card h3{margin-top:0}
+.modal-card p{color:var(--muted);font-size:.93rem}
+.modal-card .btn{margin-top:.6rem}
+.modal-card input,.modal-card textarea{
+  width:100%;font-family:inherit;font-size:.94rem;padding:.65rem .85rem;border-radius:10px;
+  border:1px solid var(--line);margin-bottom:.7rem;background:#fdfafc;color:var(--ink);
+}
+.modal-card textarea{min-height:96px;resize:vertical}
+.modal-card input:focus,.modal-card textarea:focus{outline:2px solid rgba(142,35,64,.35);border-color:var(--wine)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>暗黑童话系列小红帽</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about">品牌缘起</a>
+      <a href="#series">系列图鉴</a>
+      <a href="#craft">做工解析</a>
+      <a href="#journal">故事手记</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#contact">体验预约</a>
+      <form class="search" id="searchForm" role="search" onsubmit="return false;">
+        <label for="q" class="skip">搜索系列作品</label>
+        <input id="q" type="search" placeholder="搜索斗篷、狼影、红线…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="pill">Dark Fairy Tale · Red Hood</span>
+        <h1 id="heroTitle">把森林的寒意缝进斗篷：<br><em>暗黑童话系列小红帽</em>品牌空间</h1>
+        <p class="lead">暗黑童话系列小红帽以“林间夜路、红色斗篷与狼影”为叙事母题，用羊毛呢、酒红缎面与手工锁边，把一则被误读的童话重新讲成适合当代人的衣装语言。每一季围绕一件斗篷展开，把红帽子的选择权交还给穿它的人。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#series">查看系列图鉴</a>
+          <a class="btn btn-ghost" href="#craft">了解手作工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>7</b>个已发布系列</div>
+          <div><b>96</b>道手工工序</div>
+          <div><b>23</b>次联名企划</div>
+          <div><b>1800+</b>位体验者</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="暗黑童话系列小红帽主视觉：夜色森林中的红色斗篷剪影" width="900" height="1125" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap intro-grid">
+      <div>
+        <span class="eyebrow">Brand Origin</span>
+        <h2 id="aboutTitle">一个关于红线、狼影与选择的品牌故事</h2>
+        <p>暗黑童话系列小红帽并不是把童话“变黑”，而是把原版故事里被删去的那部分还原出来——森林原本就很深，夜里确实有风，走得越远，越需要一件能裹住自己的斗篷。我们以此为出发点，构建了完整的暗黑童话小红帽产品线：从及膝斗篷、短款披肩，到帽兜、发带、束腰与猎装靴扣，每一件单品都可以单独穿着，也可以在系列内自由组合。</p>
+        <p>品牌创立于2019年，最初只是三个服装设计专业毕业生在旧仓库里的工作台。我们用一整季的时间只做一件事：把一件斗篷的领口做到能立在风里不塌。后来这条暗黑童话系列小红帽的“红线”被越来越多人记住——它既是缝纫时反复穿过的线，也是故事里那条标记归路的线。</p>
+        <blockquote class="quote">“森林不会改变，能改变的是我们穿过它时的样子。”——品牌手记第一页</blockquote>
+        <p>我们不追逐季度爆款，而更在意衣服能否经受住多次穿着与洗涤。暗黑童话小红帽的全部面料均经过缩水测试，深色系采用活性染料，帽兜内衬使用亲肤的铜氨丝，避免长时间佩戴造成颈部摩擦。品牌同时提供小改尺寸服务，让同一件斗篷能被不同身形的人好好穿下去。</p>
+        <div class="facts">
+          <div class="fact"><b>2019</b><span>品牌创立，首个暗黑童话小红帽系列发布</span></div>
+          <div class="fact"><b>86%</b><span>面料为可追溯来源的天然纤维</span></div>
+          <div class="fact"><b>3次</b><span>每件斗篷的平均版型打样次数</span></div>
+          <div class="fact"><b>28天</b><span>手作订单的标准制作周期</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=800&q=70" alt="暗黑童话小红帽工作台上的酒红羊毛面料与手工针线" width="800" height="1000" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="series" class="bg-alt" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Series Atlas</span>
+        <h2 id="seriesTitle">暗黑童话小红帽系列图鉴</h2>
+        <p>点击标签筛选你关心的主题方向，每件作品都附有面料说明与适用场景。喜欢哪一件，可以点一次爱心留下你的选择，也可以收藏起来慢慢比较。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="系列主题筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="斗篷" aria-pressed="false">斗篷</button>
+          <button class="tag-btn" data-tag="帽兜" aria-pressed="false">帽兜</button>
+          <button class="tag-btn" data-tag="配饰" aria-pressed="false">配饰</button>
+          <button class="tag-btn" data-tag="联名" aria-pressed="false">联名企划</button>
+        </div>
+        <span class="hint" id="countHint">共 6 件作品</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="斗篷">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="暗黑童话系列小红帽长斗篷，酒红羊毛呢配深色缎面里衬" width="700" height="480" loading="lazy">
+            <span class="badge">斗篷</span>
+          </figure>
+          <div class="card-body">
+            <h3>夜路长斗篷 · 第一夜</h3>
+            <p>420克酒红羊毛呢，双层帽兜可拆，下摆做开衩处理方便骑行与步行，适合秋冬城市夜出与户外拍摄。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="128">♥ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="帽兜">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="暗黑童话小红帽帽兜单品，黑色针织与红边缝线细节" width="700" height="480" loading="lazy">
+            <span class="badge">帽兜</span>
+          </figure>
+          <div class="card-body">
+            <h3>狼影帽兜 · 双面穿</h3>
+            <p>正面哑光黑、反面暗红，铜氨丝内衬贴肤；帽口加暗藏支撑线，风里也能维持轮廓。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="94">♥ <span>94</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="配饰">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="暗黑童话小红帽配饰：红色缎带与金属扣件组合" width="700" height="480" loading="lazy">
+            <span class="badge">配饰</span>
+          </figure>
+          <div class="card-body">
+            <h3>红线束带组</h3>
+            <p>宽缎带与做旧黄铜扣自由搭配，可束腰、可绑腕、可固定斗篷，是系列里使用率最高的配件。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="76">♥ <span>76</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="联名">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="暗黑童话小红帽联名企划拍摄现场，模特身着短款披肩" width="700" height="480" loading="lazy">
+            <span class="badge">联名</span>
+          </figure>
+          <div class="card-body">
+            <h3>林中回声 · 独立摄影师联名</h3>
+            <p>与自然光摄影师合作开发的短款披肩，专为阴天与黄昏场景调色，口袋内藏镜头布位。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="112">♥ <span>112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="斗篷">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=700&q=70" alt="暗黑童话小红帽猎装短斗篷，深色外搭与靴扣细节" width="700" height="480" loading="lazy">
+            <span class="badge">斗篷</span>
+          </figure>
+          <div class="card-body">
+            <h3>猎装短斗篷 · 结绳版</h3>
+            <p>及臀长度，前襟以皮绳系结代替纽扣，穿脱安静利落；肩线留出叠穿衬衫与针织的余量。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="63">♥ <span>63</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="配饰 联名">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?auto=format&fit=crop&w=700&q=70" alt="暗黑童话小红帽与书店联名系列，暗红书签与布艺组合" width="700" height="480" loading="lazy">
+            <span class="badge">联名 · 配饰</span>
+          </figure>
+          <div class="card-body">
+            <h3>夜读计划 · 书店联名</h3>
+            <p>为深夜阅读场景开发的暗红书签布艺与斗篷扣组合，附赠一张森林夜路地图卡。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="58">♥ <span>58</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">暂无匹配的系列作品，换个标签试试看。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Craft &amp; Making</span>
+        <h2 id="craftTitle">一件暗黑童话小红帽斗篷的诞生过程</h2>
+        <p>从面料缩水到帽兜定型，我们在每一道工序上都保留了可检查的记录。以下是作品从图纸走向衣柜的四个关键阶段。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="no"></span>
+          <h3>选料与缩水测试</h3>
+          <p>羊毛呢、厚棉布与缎面进场后先做整匹缩水与色牢度测试，记录克重与水洗前后尺寸变化，再决定是否用于斗篷主料。</p>
+        </div>
+        <div class="step">
+          <span class="no"></span>
+          <h3>版型打样与试穿</h3>
+          <p>每款至少完成三轮纸样与三轮试穿，邀请不同身高与肩宽的人试穿，重点调整帽兜深度、袖窿活动量与下摆摆动幅度。</p>
+        </div>
+        <div class="step">
+          <span class="no"></span>
+          <h3>缝制与手工锁边</h3>
+          <p>主缝采用双折包缝，受力处加托布衬；帽口与下摆以手工锁边收口，暗黑童话小红帽系列标志性的红边缝线在此完成。</p>
+        </div>
+        <div class="step">
+          <span class="no"></span>
+          <h3>整烫、检验与出厂</h3>
+          <p>每件成品经过线头检查、扣件拉力测试与徽章位置核对，附上一张标注工序编号的纸卡，方便日后返修与保养查询。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" class="bg-dark" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">故事手记：关于暗黑童话小红帽的现场记录</h2>
+        <p>品牌团队与穿着者的碎片记录，包含系列动态、展陈幕后与面料实验，供你了解暗黑童话小红帽背后的真实日常。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>冬季夜路系列完成帽兜定型改良</h3>
+          <p>新批次在帽口暗藏一条可弯折的细支撑线，解决了此前大风天气帽兜贴脸的问题。回访的三十二位穿着者中，有二十九位表示轮廓更稳定，同时保留了折叠收纳的便利性。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <h3>旧仓库开放日：把工作台搬到展厅</h3>
+          <p>开放日展出了六件不同阶段的斗篷半成品，从裁片到锁边逐层摆放，参观者可以触摸面料、查看缝线走向，也可以在现场试穿已完成的暗黑童话小红帽作品。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-09-12">2026.09.12</time>
+          <h3>染料实验：让暗红在老照片里也不显沉闷</h3>
+          <p>团队测试了九组酒红配方，最终选定的颜色在阴天光线下偏冷、在暖光下偏沉。我们保留了每次打样的色卡，用于后续补色与修补时的参照。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-08-05">2026.08.05</time>
+          <h3>与书店合作延展夜读场景</h3>
+          <p>夜读计划推出后，不少穿着者分享了自己把斗篷披在椅背上看书的照片。基于这些反馈，下一季会加入更轻的薄款披肩，用于室内与过渡季节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于暗黑童话小红帽的常见疑问</h2>
+        <p>整理了穿着者最常问的几个问题，点击展开查看回答。如果没有找到你要的答案，可以在页面底部留下你的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>暗黑童话小红帽的斗篷适合哪些季节穿？</summary>
+          <p>主力款使用420克羊毛呢，适合深秋至冬末；短款披肩与薄款披肩适合春秋与室内外过渡场景。帽兜和束带可以单独拆下，用来调整整体厚度。</p>
+        </details>
+        <details>
+          <summary>深色面料会不会容易掉色或缩水？</summary>
+          <p>所有面料在裁剪前已完成缩水测试与色牢度测试，深色部分采用活性染料。日常建议冷水手洗或干洗，避免长时间浸泡与暴晒，可以明显延长色彩寿命。</p>
+        </details>
+        <details>
+          <summary>手作订单需要等多久，可以改尺寸吗？</summary>
+          <p>标准手作周期约为二十八天，旺季可能延长。我们提供肩宽、袖长与下摆长度的微调服务，下单时备注即可，未穿过的新品可免费修改一次。</p>
+        </details>
+        <details>
+          <summary>联名企划的作品会补货吗？</summary>
+          <p>联名系列通常为限量制作，售完不补。若数量允许，我们会在故事手记中提前公布少量返场信息，建议关注系列图鉴区域的更新。</p>
+        </details>
+        <details>
+          <summary>线下体验活动需要预约吗？</summary>
+          <p>需要。体验区一次可接待八人，建议提前预约以便安排试穿尺码。活动内容包括面料触摸、帽兜试戴与斗篷搭配建议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#ffbccd">Visit &amp; Booking</span>
+          <h2 id="contactTitle">来工作间试穿一件属于你的暗黑童话小红帽</h2>
+          <p>每逢周末开放试穿与工艺讲解，你可以带上自己的外套来比较叠穿效果，也可以请手工师傅现场调整帽兜松紧。预约后会收到一份到场指引与面料小样清单。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openBooking" type="button">预约试穿</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>暗黑童话系列小红帽</h4>
+        <p>以暗黑童话小红帽为叙事核心的原创手作服饰品牌，专注斗篷、帽兜与配饰的设计、制作与体验。</p>
+      </div>
+      <div>
+        <h4>系列导航</h4>
+        <ul>
+          <li><a href="#series">系列图鉴</a></li>
+          <li><a href="#craft">做工解析</a></li>
+          <li><a href="#journal">故事手记</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络方式</h4>
+        <ul>
+          <li>工作日 10:00–19:00</li>
+          <li>线上咨询：品牌小助手</li>
+          <li>线下开放：周末预约制</li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>暗黑童话系列小红帽</li>
+          <li>暗黑童话小红帽</li>
+          <li>暗黑系小红帽手作服饰</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 暗黑童话系列小红帽 · 保留所有权利</span>
+      <span>内容更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+  <div class="modal-card">
+    <h3 id="bookingTitle">预约试穿与工艺讲解</h3>
+    <p>留下联系方式与希望到场的时段，品牌小助手会在一个工作日内回复确认。</p>
+    <label for="bkName" class="skip">称呼</label>
+    <input id="bkName" type="text" placeholder="你的称呼">
+    <label for="bkContact" class="skip">联系方式</label>
+    <input id="bkContact" type="text" placeholder="手机或邮箱">
+    <label for="bkNote" class="skip">补充说明</label>
+    <textarea id="bkNote" placeholder="想试穿的系列或尺码需求（选填）"></textarea>
+    <button class="btn btn-primary" id="submitBooking" type="button">提交预约</button>
+    <button class="btn btn-ghost" id="closeBooking" type="button" style="color:var(--ink);border-color:var(--line)">关闭</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"暗黑童话系列小红帽",
+  "alternateName":"暗黑童话小红帽",
+  "description":"以暗黑童话系列小红帽为核心的原创手作服饰品牌，提供斗篷、帽兜、配饰与联名企划。",
+  "slogan":"把森林的寒意缝进斗篷",
+  "foundingDate":"2019",
+  "keywords":"暗黑童话系列小红帽,暗黑童话小红帽,暗黑系小红帽手作服饰"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"暗黑童话系列小红帽品牌官网",
+  "inLanguage":"zh-CN",
+  "url":"https://example.com/",
+  "about":{"@type":"Brand","name":"暗黑童话系列小红帽"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 卡片筛选
+  var tagBar=document.getElementById('tagBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint=document.getElementById('countHint');
+  var empty=document.getElementById('emptyTip');
+  var q=document.getElementById('q');
+  var searchBtn=document.getElementById('searchBtn');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tag=c.getAttribute('data-tag')||'';
+      var text=(c.textContent+' '+(c.querySelector('img')?c.querySelector('img').alt:'')).toLowerCase();
+      var tagOk=(activeTag==='all')||tag.indexOf(activeTag)>-1;
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    hint.textContent='共 '+shown+' 件作品';
+    empty.style.display=shown===0?'block':'none';
+  }
+
+  tagBar.addEventListener('click',function(e){
+    var b=e.target.closest('.tag-btn');
+    if(!b)return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'),function(x){
+      x.setAttribute('aria-pressed', x===b?'true':'false');
+    });
+    activeTag=b.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  function doSearch(){
+    var kw=(q.value||'').trim();
+    applyFilter();
+    if(!kw){
+      showToast('已显示全部系列作品');
+    }else{
+      var shown=cards.filter(function(c){return c.style.display!=='none';}).length;
+      showToast(shown>0?('找到 '+shown+' 件与“'+kw+'”相关的作品'):('没有找到与“'+kw+'”相关的作品，可尝试“斗篷”“配饰”'));
+      document.getElementById('series').scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+  q.addEventListener('input',applyFilter);
+
+  // 点赞与收藏
+  document.getElementById('cardGrid').addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var num=like.querySelector('span');
+      var base=parseInt(like.getAttribute('data-count'),10);
+      var on=like.classList.toggle('active');
+      var cur=parseInt(num.textContent,10);
+      num.textContent=on?(base+1):base;
+      showToast(on?'已为这件作品点亮爱心':'已取消点亮');
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var on2=fav.getAttribute('aria-pressed')==='true';
+      fav.setAttribute('aria-pressed',on2?'false':'true');
+      fav.textContent=on2?'☆ 收藏':'★ 已收藏';
+      fav.classList.toggle('active',!on2);
+      showToast(on2?'已取消收藏':'已加入你的收藏清单');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制，可分享给朋友');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(txt){
+    var ta=document.createElement('textarea');
+    ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('本页链接已复制，可分享给朋友');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  // 预约弹窗
+  var modal=document.getElementById('bookingModal');
+  var openBtn=document.getElementById('openBooking');
+  openBtn.addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('bkName').focus();
+  });
+  document.getElementById('closeBooking').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))modal.classList.remove('show');});
+  document.getElementById('submitBooking').addEventListener('click',function(){
+    var n=document.getElementById('bkName').value.trim();
+    var c=document.getElementById('bkContact').value.trim();
+    if(!n||!c){showToast('请先填写称呼和联系方式');return;}
+    modal.classList.remove('show');
+    showToast('预约已提交，品牌小助手将在一个工作日内联系你');
+    document.getElementById('bkName').value='';
+    document.getElementById('bkContact').value='';
+    document.getElementById('bkNote').value='';
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>560);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 导航高亮
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  function highlight(){
+    var pos=window.scrollY+120;
+    var cur=null;
+    sections.forEach(function(s){if(s.offsetTop<=pos)cur=s;});
+    links.forEach(function(a){
+      if(cur&&a.getAttribute('href')==='#'+cur.id){a.setAttribute('aria-current','true');}
+      else{a.removeAttribute('aria-current');}
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
